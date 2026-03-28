@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Secrets & Credentials
+credentials.json
+ghostwriter/credentials.json
+.env
+
+# OS Files
+.DS_Store
+
+# Cloud Functions
+.gcloudignore

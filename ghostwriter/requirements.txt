@@ -1,0 +1,9 @@
+functions-framework>=3.0.0
+requests>=2.31.0
+urllib3>=2.2.0
+gspread>=6.0.0
+google-generativeai>=0.7.0
+google-auth>=2.27.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+python-dateutil
