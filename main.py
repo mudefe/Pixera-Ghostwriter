@@ -213,7 +213,8 @@ def fetch_rss_feeds(request):
                         analysis.get("category"),# F
                         analysis.get("summary"),# G
                         "BEKLIYOR",             # H
-                        "", "", "", "", "", "", "" # I - O (7 empty columns)
+                        "", "", "", "", "",     # I-M: Başlık, Site Metni, IG, TW, LI
+                        "HAYIR", "HAYIR", "HAYIR" # N-P: IG Check, TW Check, LI Check
                     ]
                     
                     rows_to_append.append(row)
